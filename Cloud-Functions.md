@@ -55,3 +55,52 @@ In addition to database interactions, Firebase Cloud Functions also utilize envi
 - It is recommended to manage environmental variables securely, avoiding hardcoding sensitive information directly into the codebase.
 - Firebase provides tools for managing environmental variables both locally and in production environments.
 - Developers should be cautious when handling environmental variables to prevent accidental exposure of sensitive information.
+
+## Spotify API Functions
+
+These cloud functions interact with the Spotify API to retrieve various information such as access tokens, new releases, artist data, and search results.
+
+### Getting Spotify Access Token
+
+The `getSpotifyToken` function retrieves an access token from the Spotify API using client credentials.
+
+#### Function Logic
+
+- Fetches client ID and client secret from Firebase environment variables.
+- Prepares a request body with grant type, client ID, and client secret.
+- Sends a POST request to the Spotify API token endpoint.
+- Retrieves and returns the access token.
+
+### Retrieving New Releases
+
+The `returnNewReleases` function fetches information about new releases from the Spotify API.
+
+#### Function Logic
+
+- Accepts an access token as a query parameter.
+- Constructs a request to the Spotify API endpoint for new releases.
+- Sends a GET request with the access token in the authorization header.
+- Parses the response and returns relevant album information.
+
+### Getting Artist Data
+
+The `getArtistData` function retrieves information about a specific artist, including their top tracks and albums.
+
+#### Function Logic
+
+- Accepts an access token and artist ID as query parameters.
+- Constructs requests to fetch information about the artist, their top tracks, and albums.
+- Parses the responses and returns a combined object containing albums and artist details.
+
+### Searching Spotify
+
+The `searchSpotify` function allows users to search for artists on Spotify.
+
+#### Function Logic
+
+- Accepts an access token and artist name as query parameters.
+- Constructs a search query URL for the Spotify API.
+- Sends a GET request to the search endpoint.
+- Parses the response and returns relevant artist information.
+
+
