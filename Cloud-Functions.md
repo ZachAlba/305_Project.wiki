@@ -8,7 +8,7 @@ Firebase Cloud Functions are utilized in this application to interact with the F
 
 ### Retrieving Posts
 
-One of the primary functionalities of our cloud functions is to retrieve posts from the database. We have a cloud function named `getPosts` which accepts various query parameters to tailor the returned posts.
+One of the primary functionalities of our cloud functions is to retrieve posts from the database. We have a cloud function named [`getPosts`](https://github.com/ZachAlba/305_Project/blob/main/tools/index.js#L160-L210) which accepts various query parameters to tailor the returned posts.
 
 #### Query Parameters
 
@@ -36,72 +36,51 @@ Another functionality provided by our cloud functions is finding users with user
 
 #### Function Logic
 
-- The cloud function `getCloseUsers` accepts a search term as a query parameter.
-- It retrieves all usernames from the database and calculates their similarity to the search term using the Levenshtein distance.
-- Users with usernames closely matching the search term are returned as results.
-- The function logs relevant information and handles errors appropriately.
-
-## Using Firebase Environmental Variables
-
-In addition to database interactions, Firebase Cloud Functions also utilize environmental variables for configuration and sensitive information management. This section explains how to use Firebase environmental variables effectively.
-
-### Configuration
-
-- Firebase environmental variables are used to store configuration parameters such as API keys and database URLs.
-- These variables are accessed within cloud functions to ensure secure and configurable behavior.
-
-### Best Practices
-
-- It is recommended to manage environmental variables securely, avoiding hardcoding sensitive information directly into the codebase.
-- Firebase provides tools for managing environmental variables both locally and in production environments.
-- Developers should be cautious when handling environmental variables to prevent accidental exposure of sensitive information.
+- The cloud function [`getCloseUsers`](https://github.com/ZachAlba/305_Project/blob/main/tools/index.js#L236-L294) implements the logic for finding users with usernames similar to the provided search term.
+- It retrieves all usernames from the database, calculates the Levenshtein distance between each username and the search term, and returns the usernames with the closest matches.
+- The function logs relevant information during execution and handles errors gracefully.
 
 ## Spotify API Functions
 
-These cloud functions interact with the Spotify API to retrieve various information such as access tokens, new releases, artist data, and search results.
+This section outlines the cloud functions responsible for interacting with the Spotify API.
 
-### Getting Spotify Access Token
+### Retrieving Spotify Access Token
 
-The `getSpotifyToken` function retrieves an access token from the Spotify API using client credentials.
+The cloud function [`getSpotifyToken`](https://github.com/ZachAlba/305_Project/blob/main/tools/index.js#L106-L141) is responsible for retrieving the access token required to make requests to the Spotify API.
 
 #### Function Logic
 
-- Fetches client ID and client secret from Firebase environment variables.
-- Prepares a request body with grant type, client ID, and client secret.
-- Sends a POST request to the Spotify API token endpoint.
-- Retrieves and returns the access token.
+- The function retrieves the client ID and client secret from Firebase environment variables.
+- It sends a request to the Spotify API to obtain the access token using client credentials flow.
+- The access token is then returned to the client for further use.
 
 ### Retrieving New Releases
 
-The `returnNewReleases` function fetches information about new releases from the Spotify API.
+The cloud function [`returnNewReleases`](https://github.com/ZachAlba/305_Project/blob/main/tools/index.js#L146-L198) fetches the latest new releases from the Spotify API.
 
 #### Function Logic
 
-- Accepts an access token as a query parameter.
-- Constructs a request to the Spotify API endpoint for new releases.
-- Sends a GET request with the access token in the authorization header.
-- Parses the response and returns relevant album information.
+- The function receives a token as a query parameter, which is used to authenticate the request to the Spotify API.
+- It sends a request to the Spotify API to retrieve the latest new releases.
+- The response is parsed and formatted before being sent back to the client.
 
-### Getting Artist Data
+### Retrieving Artist Data
 
-The `getArtistData` function retrieves information about a specific artist, including their top tracks and albums.
+The cloud function [`getArtistData`](https://github.com/ZachAlba/305_Project/blob/main/tools/index.js#L203-L271) retrieves data about a specific artist from the Spotify API.
 
 #### Function Logic
 
-- Accepts an access token and artist ID as query parameters.
-- Constructs requests to fetch information about the artist, their top tracks, and albums.
-- Parses the responses and returns a combined object containing albums and artist details.
+- The function receives a token and an artist ID as query parameters.
+- It sends requests to the Spotify API to fetch information about the artist, including top tracks and albums.
+- The responses are parsed and combined before being sent back to the client.
 
 ### Searching Spotify
 
-The `searchSpotify` function allows users to search for artists on Spotify.
-[View `searchSpotify` function in index.js](https://github.com/ZachAlba/305_Project/blob/main/tools/index.js#L401-L463)
+The cloud function [`searchSpotify`](https://github.com/ZachAlba/305_Project/blob/main/tools/index.js#L276-L334) allows users to search for artists on Spotify.
 
 #### Function Logic
 
-- Accepts an access token and artist name as query parameters.
-- Constructs a search query URL for the Spotify API.
-- Sends a GET request to the search endpoint.
-- Parses the response and returns relevant artist information.
-
+- The function receives a token and an artist name as query parameters.
+- It sends a request to the Spotify API to search for the specified artist.
+- The response is parsed and formatted before being sent back to the client.
 
