@@ -95,6 +95,7 @@ The `getArtistData` function retrieves information about a specific artist, incl
 ### Searching Spotify
 
 The `searchSpotify` function allows users to search for artists on Spotify.
+[View `searchSpotify` function in index.js](https://github.com/ZachAlba/305_Project/blob/main/tools/index.js#L401-L463)
 
 #### Function Logic
 
