@@ -8,7 +8,7 @@ Firebase Cloud Functions are utilized in this application to interact with the F
 
 ### Retrieving Posts
 
-One of the primary functionalities of our cloud functions is to retrieve posts from the database. We have a cloud function named [`getPosts`](https://github.com/ZachAlba/305_Project/blob/main/tools/index.js#L160-L210) which accepts various query parameters to tailor the returned posts.
+One of the primary functionalities of our cloud functions is to retrieve posts from the database. We have a cloud function named [`getPosts`](https://github.com/ZachAlba/305_Project/blob/main/tools/index.js#L465-L562) which accepts various query parameters to tailor the returned posts.
 
 #### Query Parameters
 
@@ -36,7 +36,7 @@ Another functionality provided by our cloud functions is finding users with user
 
 #### Function Logic
 
-- The cloud function [`getCloseUsers`](https://github.com/ZachAlba/305_Project/blob/main/tools/index.js#L236-L294) implements the logic for finding users with usernames similar to the provided search term.
+- The cloud function [`getCloseUsers`](https://github.com/ZachAlba/305_Project/blob/main/tools/index.js#L564-L598) implements the logic for finding users with usernames similar to the provided search term.
 - It retrieves all usernames from the database, calculates the Levenshtein distance between each username and the search term, and returns the usernames with the closest matches.
 - The function logs relevant information during execution and handles errors gracefully.
 
@@ -46,7 +46,7 @@ This section outlines the cloud functions responsible for interacting with the S
 
 ### Retrieving Spotify Access Token
 
-The cloud function [`getSpotifyToken`](https://github.com/ZachAlba/305_Project/blob/main/tools/index.js#L106-L141) is responsible for retrieving the access token required to make requests to the Spotify API.
+The cloud function [`getSpotifyToken`](https://github.com/ZachAlba/305_Project/blob/main/tools/index.js#L179-L238) is responsible for retrieving the access token required to make requests to the Spotify API.
 
 #### Function Logic
 
@@ -56,7 +56,7 @@ The cloud function [`getSpotifyToken`](https://github.com/ZachAlba/305_Project/b
 
 ### Retrieving New Releases
 
-The cloud function [`returnNewReleases`](https://github.com/ZachAlba/305_Project/blob/main/tools/index.js#L146-L198) fetches the latest new releases from the Spotify API.
+The cloud function [`returnNewReleases`](https://github.com/ZachAlba/305_Project/blob/main/tools/index.js#L240-L297) fetches the latest new releases from the Spotify API.
 
 #### Function Logic
 
@@ -66,7 +66,7 @@ The cloud function [`returnNewReleases`](https://github.com/ZachAlba/305_Project
 
 ### Retrieving Artist Data
 
-The cloud function [`getArtistData`](https://github.com/ZachAlba/305_Project/blob/main/tools/index.js#L203-L271) retrieves data about a specific artist from the Spotify API.
+The cloud function [`getArtistData`](https://github.com/ZachAlba/305_Project/blob/main/tools/index.js#L299-L398) retrieves data about a specific artist from the Spotify API.
 
 #### Function Logic
 
@@ -76,7 +76,7 @@ The cloud function [`getArtistData`](https://github.com/ZachAlba/305_Project/blo
 
 ### Searching Spotify
 
-The cloud function [`searchSpotify`](https://github.com/ZachAlba/305_Project/blob/main/tools/index.js#L276-L334) allows users to search for artists on Spotify.
+The cloud function [`searchSpotify`](https://github.com/ZachAlba/305_Project/blob/main/tools/index.js#L401-L463) allows users to search for artists on Spotify.
 
 #### Function Logic
 
