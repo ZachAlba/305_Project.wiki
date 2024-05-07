@@ -48,7 +48,7 @@ Below are some examples of the actual blocks used in SoundScribe. These blocks a
 #### [Sign in/Sign up Screen](https://zachalba.github.io/305_Project/img/sign_in.png)
 ![Sign up Screen](https://zachalba.github.io/305_Project/img/sign_in.png)
 
-#### Calling a custom cloud function
+#### [Calling a custom cloud function](https://zachalba.github.io/305_Project/img/calling_cloud.png)
 ![Calling Cloud](https://zachalba.github.io/305_Project/img/calling_cloud.png)
 
 ## Resources
