@@ -11,16 +11,16 @@ Welcome to the 305_Project Wiki! This wiki serves as a central repository for al
 
 ## Firebase Realtime Database (RTDB)
 
-Our Firebase Realtime Database documentation contains information about our database schema, data structure, and usage guidelines. You can access the documentation [here](link-to-firebase-rtdb-docs).
+Our Firebase Realtime Database documentation contains information about our database schema, data structure, and usage guidelines. 
 
 ## Thunkable UI & Blocks
 
-Learn about our Thunkable UI design and blocks configuration. This section provides guides, tutorials, and resources for building app interfaces and logic. Access it [here](link-to-thunkable-docs).
+Learn about our Thunkable UI design and blocks configuration. This section provides guides, tutorials, and resources for building app interfaces and logic. 
 
 ## Cloud Functions
 
-Explore our Cloud Functions documentation to understand how we implement server-side logic for our application. This section covers function definitions, usage examples, and deployment procedures. Find more information [here](link-to-cloud-functions-docs).
+Explore our Cloud Functions documentation to understand how we implement server-side logic for our application. This section covers function definitions, usage examples, and deployment procedures. 
 
 ## Version Control
 
-Discover how we manage version control for our project. This section outlines our version control practices, tools used, and guidelines for collaboration. Find more information [here](link-to-version-control-docs).
+Discover how we manage version control for our project. This section outlines our version control practices, tools used, and guidelines for collaboration. 
