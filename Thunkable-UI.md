@@ -34,7 +34,7 @@ Key features of Thunkable's blocks editor include:
 
 ### Examples of Blocks
 
-![Block Example 1](path/to/block_example1.png)
+![The blocks for the Home Screen](https://zachalba.github.io/305_Project/img/home_Screen.png)
 ![Block Example 2](path/to/block_example2.png)
 
 With Thunkable's UI editor and blocks editor, you can build sophisticated mobile apps with ease, regardless of your programming experience.
