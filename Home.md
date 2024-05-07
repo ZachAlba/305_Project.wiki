@@ -2,7 +2,7 @@
 
 Welcome to the 305_Project Wiki! This wiki serves as a central repository for all project-related documentation, resources, and guides.
 
-Looking for a user guide? Check it out [here](https://zachalba.github.io/305_Project/)
+Looking for a user guide? Check it out [here](https://zachalba.github.io/305_Project/).
 
 ## Table of Contents
 
