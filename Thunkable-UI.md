@@ -42,7 +42,14 @@ With Thunkable's UI editor and blocks editor, you can build sophisticated mobile
 
 Below are some examples of the actual blocks used in SoundScribe. These blocks are translated into JSON and XML by the [Thunkd tool](https://github.com/SupurCalvinHiggins/thunkd) for version control purposes.
 
+#### Home Screen - New Releases from Spotify
 ![Home Screen](https://zachalba.github.io/305_Project/img/home_Screen.png)
+
+#### Sign in/Sign up Screen
+![Sign up Screen](https://zachalba.github.io/305_Project/img/sign_in.png)
+
+#### Calling a custom cloud function
+![Calling Cloud](https://zachalba.github.io/305_Project/img/calling_cloud.png)
 
 ## Resources
 
