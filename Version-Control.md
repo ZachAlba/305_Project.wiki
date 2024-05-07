@@ -11,7 +11,7 @@ We also follow the 305Soft Version Control Guide to ensure all developers use th
 
 - [GitHub Guides](https://guides.github.com/): Official guides and documentation for using GitHub effectively.
 
-## Contact SCRUM Master
+### Contact SCRUM Master
 
 For any questions, concerns, or assistance regarding version control and project management, please contact our SCRUM Master:
 
