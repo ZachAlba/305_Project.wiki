@@ -4,7 +4,7 @@ Welcome to the 305_Project Wiki! This wiki serves as a central repository for al
 
 ## Table of Contents
 
-1. [Firebase Realtime Database (RTDB)](/Firebase-Real-Time-Database)
+1. [Firebase Realtime Database (RTDB)](https://github.com/ZachAlba/305_Project/wiki/Firebase-Real-Time-Database)
 2. [Thunkable UI & Blocks](#thunkable-ui--blocks)
 3. [Cloud Functions](https://github.com/ZachAlba/305_Project/wiki/Cloud-Functions)
 4. [Version Control](#version-control)
