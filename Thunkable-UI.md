@@ -14,6 +14,10 @@ Key features of Thunkable's UI editor include:
 
 - **Preview Mode**: Preview your app's UI in real-time to see how it will look and behave on a mobile device. Thunkable's live preview feature allows you to test your app's UI as you build it, making it easy to iterate and refine your design.
 
+### Examples of UI Elements
+
+![Several UI Possible UI Elements](https://zachalba.github.io/305_Project/img/thunkable_ui_elements.png)
+
 ## Blocks
 
 Thunkable uses a visual programming language based on blocks to define the behavior and logic of your mobile app. With Thunkable's blocks editor, you can create complex app functionality without writing a single line of code. Instead, you simply drag and connect blocks to build your app's logic.
@@ -28,5 +32,15 @@ Key features of Thunkable's blocks editor include:
 
 - **Built-in Components**: Thunkable offers a library of built-in blocks for accessing device features, such as the camera, GPS, accelerometer, and more. These blocks allow you to incorporate device functionality into your app without writing low-level code.
 
+### Examples of Blocks
+
+![Block Example 1](path/to/block_example1.png)
+![Block Example 2](path/to/block_example2.png)
+
 With Thunkable's UI editor and blocks editor, you can build sophisticated mobile apps with ease, regardless of your programming experience.
 
+## Resources
+
+- [Thunkable Documentation](https://docs.thunkable.com/)
+- [Thunkable Community](https://community.thunkable.com/)
+- [Thunkable YouTube Channel](https://www.youtube.com/c/thunkable)
