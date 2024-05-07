@@ -1,6 +1,6 @@
 # Version Control with Thunkd
 
-We utilize the Thunkd tool for version control and group collaboration on Thunkable. More information on this setting up and using this tool can be found at the [Thunkd Repository](https://github.com/SupurCalvinHiggins/thunkd).
+We utilize the Thunkd tool for version control and group collaboration on Thunkable. More information on setting up and using this tool can be found at the [Thunkd Repository](https://github.com/SupurCalvinHiggins/thunkd).
 
 # 305Soft Version Control Guide
 
