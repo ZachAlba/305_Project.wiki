@@ -38,6 +38,12 @@ Key features of Thunkable's blocks editor include:
 
 With Thunkable's UI editor and blocks editor, you can build sophisticated mobile apps with ease, regardless of your programming experience.
 
+# Our Blocks
+
+Below are some examples of the actual blocks used in SoundScribe. These blocks are translated into JSON and XML by the [Thunkd tool](https://github.com/SupurCalvinHiggins/thunkd) for version control purposes.
+
+![Home Screen](https://zachalba.github.io/305_Project/img/home_Screen.png)
+
 ## Resources
 
 - [Thunkable Documentation](https://docs.thunkable.com/)
