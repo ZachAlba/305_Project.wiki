@@ -23,7 +23,7 @@ One of the primary functionalities of our cloud functions is to retrieve posts f
 - If `single` is set to `true`, it retrieves posts belonging only to the specified user.
 - If `replies` is set to `true`, it retrieves replies to a specific post.
 - If neither `single` nor `replies` is specified, it retrieves posts from users that the specified user is following.
-- The function logs relevant information during execution and handles errors gracefully.
+- The function logs relevant information to Google Cloud console during execution and handles errors gracefully.
 
 ### Finding Close Users
 
@@ -38,7 +38,7 @@ Another functionality provided by our cloud functions is finding users with user
 
 - The cloud function [`getCloseUsers`](https://github.com/ZachAlba/305_Project/blob/main/tools/index.js#L564-L598) implements the logic for finding users with usernames similar to the provided search term.
 - It retrieves all usernames from the database, calculates the Levenshtein distance between each username and the search term, and returns the usernames with the closest matches.
-- The function logs relevant information during execution and handles errors gracefully.
+- The function logs relevant information to Google Cloud console during execution and handles errors gracefully.
 
 ## Spotify API Functions
 
